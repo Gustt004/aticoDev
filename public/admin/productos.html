@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Administrar Productos</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <header>
+    <a href="../index.html" class="logo">🏠 Volver al inicio</a>
+    <h1>Administración de Productos</h1>
+    <div id="user-info"></div>
+    <button id="logout" style="display:none;">Cerrar sesión</button>
+  </header>
+
+  <main>
+    <!-- Formulario ABM -->
+    <section id="form-section">
+      <h2>Agregar / Editar Producto</h2>
+      <form id="productoForm" enctype="multipart/form-data">
+        <input type="hidden" id="productoId" name="id" />
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="descripcion">Descripción:</label>
+        <textarea id="descripcion" name="descripcion" required></textarea>
+
+        <label for="precio">Precio:</label>
+        <input type="number" id="precio" name="precio" min="0" step="0.01" required />
+
+        <label for="stock">Stock:</label>
+        <input type="number" id="stock" name="stock" min="0" required />
+
+        <label for="imagen">Imagen:</label>
+        <input type="file" id="imagen" name="imagen" accept="image/*" />
+        <img id="imagenPreview" src="" alt="Previsualización" style="display:none; max-width:150px; margin-top:10px;" />
+
+        <button type="submit">Guardar</button>
+        <button type="reset" id="limpiarForm">Limpiar</button>
+      </form>
+    </section>
+
+    <!-- Lista de productos -->
+    <section id="productos-section">
+      <h2>Listado de Productos</h2>
+      <table class="tabla-productos">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Imagen</th>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="productosTabla"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Panel de administración ATICO-DEV © 2025</p>
+  </footer>
+
+  <!-- Lógica -->
+  <script src="../js/productos.js" defer></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Administrar Productos</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <header>
+    <a href="../index.html" class="logo">🏠 Volver al inicio</a>
+    <h1>Administración de Productos</h1>
+    <div id="user-info"></div>
+    <button id="logout" style="display:none;">Cerrar sesión</button>
+  </header>
+
+  <main>
+    <!-- Formulario ABM -->
+    <section id="form-section">
+      <h2>Agregar / Editar Producto</h2>
+      <form id="productoForm" enctype="multipart/form-data">
+        <input type="hidden" id="productoId" name="id" />
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="descripcion">Descripción:</label>
+        <textarea id="descripcion" name="descripcion" required></textarea>
+
+        <label for="precio">Precio:</label>
+        <input type="number" id="precio" name="precio" min="0" step="0.01" required />
+
+        <label for="stock">Stock:</label>
+        <input type="number" id="stock" name="stock" min="0" required />
+
+        <label for="imagen">Imagen:</label>
+        <input type="file" id="imagen" name="imagen" accept="image/*" />
+        <img id="imagenPreview" src="" alt="Previsualización" style="display:none; max-width:150px; margin-top:10px;" />
+
+        <button type="submit">Guardar</button>
+        <button type="reset" id="limpiarForm">Limpiar</button>
+      </form>
+    </section>
+
+    <!-- Lista de productos -->
+    <section id="productos-section">
+      <h2>Listado de Productos</h2>
+      <table class="tabla-productos">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Imagen</th>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="productosTabla"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Panel de administración ATICO-DEV © 2025</p>
+  </footer>
+
+  <!-- Lógica -->
+  <script src="../js/productos.js" defer></script>
+</body>
+</html>

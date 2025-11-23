@@ -1,0 +1,257 @@
+/* ================== Variables =============================== */
+:root {
+  --color-fuente: #f5f5f5;
+  --color-fondo: #121212;
+  --color-accento: #12ad87;
+  --color-accento-hover: #0f8d6f;
+  --color-card: #1e1e1e;
+  --color-texto: #e0e0e0;
+  --fuente-base: "Poppins", sans-serif;
+  --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ================== Global =============================== */
+body {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a, var(--color-accento));
+  background-size: 400% 400%;
+  font-family: var(--fuente-base);
+  margin: 0;
+  color: var(--color-fuente);
+  animation: fondomov 12s ease infinite;
+  line-height: 1.6;
+}
+
+@keyframes fondomov {
+  0% { background-position: 0 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-fuente);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-accento);
+}
+
+/* ================== Header =============================== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  padding: 0 20px;
+  background-color: var(--color-card);
+  box-shadow: var(--sombra-suave);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 50px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover img {
+  transform: rotate(5deg) scale(1.05);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+button {
+  background: var(--color-accento);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: var(--color-accento-hover);
+  transform: scale(1.05);
+}
+
+#logout {
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* ================== Titulares =============================== */
+h2, h3 {
+  background-color: var(--color-card);
+  text-align: center;
+  margin: 20px auto;
+  padding: 12px;
+  border-radius: 8px;
+  width: fit-content;
+  box-shadow: var(--sombra-suave);
+}
+
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+
+/* ================== Productos =============================== */
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card.producto {
+  background: var(--color-card);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: var(--sombra-suave);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card.producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card-img {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.card-body h3 {
+  margin: 10px 0 5px;
+  font-size: 1.2rem;
+}
+
+.card-body p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+/* ================== Carrito =============================== */
+#lista-carrito {
+  list-style: none;
+  padding: 15px;
+  margin: 15px auto;
+  max-width: 600px;
+  background: var(--color-card);
+  border-radius: 12px;
+  box-shadow: var(--sombra-suave);
+}
+
+#lista-carrito li {
+  padding: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#lista-carrito .btn-quitar {
+  background: #e74c3c;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 1rem;
+  padding: 0;
+  line-height: 1;
+}
+
+#lista-carrito .btn-quitar:hover {
+  background: #c0392b;
+  transform: scale(1.1);
+}
+
+#pagar {
+  display: block;
+  margin: 20px auto;
+  border-radius: 30px;
+  font-size: 1rem;
+}
+
+/* ================== Footer =============================== */
+footer {
+  background-color: var(--color-card);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  box-shadow: var(--sombra-suave);
+}
+
+.redes a i {
+  font-size: 1.8rem;
+  margin: 0 10px;
+  color: var(--color-fuente);
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.redes a i:hover {
+  color: var(--color-accento);
+  transform: scale(1.2);
+}
+
+/* ================== Mensajes =============================== */
+.mensaje {
+  margin: 15px auto;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  text-align: center;
+  max-width: 400px;
+}
+
+.mensaje.success {
+  color: #155724;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+}
+
+.mensaje.error {
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+}
+
+/* ================== Botones Interactivos =============================== */
+button,
+#logout,
+#pagar,
+#lista-carrito .btn-quitar {
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover,
+#logout:hover,
+#pagar:hover,
+#lista-carrito .btn-quitar:hover {
+  transform: scale(1.05);
+}
+
+button:active,
+#logout:active,
+#pagar:active,
+#lista-carrito .btn-quitar:active {
+  transform: scale(0.95);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+}

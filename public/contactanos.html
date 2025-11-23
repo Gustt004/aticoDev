@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="images/icono.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script
+      src="https://kit.fontawesome.com/e6b89d61c4.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    <title>ATICO-DEV CONTACTANOS</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <a class="logo">
+        <img src="images/icono.png" alt="logo de la empresa" />
+        <h1 class="empresa">ATICO-DEV</h1>
+      </a>
+      <nav>
+        <a href="login.html" class="nav-link">Inicio de sesion</a>
+        <a href="registro.html" class="nav-link">Registro de usuarios</a>
+        <a href="nosotros.html" class="nav-link">Nosotros</a>
+      </nav>
+    </header>
+
+    <!-- Sección de Contacto -->
+    <main class="menu">
+      <h3 class="titulo-ubicacion">Nuestra sucursal</h3>
+      <div class="contenido">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3277.275055984831!2d-58.61349990000001!3d-34.7738503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcc5fce4b1d9fb%3A0xe701c3b6acbd254!2sCentro%20Comercial%20Villa%20Dorrego!5e0!3m2!1ses-419!2sar!4v1714197041024!5m2!1ses-419!2sar"
+          width="100%"
+          height="400"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <h3 class="envia-consulta">Envianos tu consulta</h3>
+      <form class="registro" action="show_data.html" method="POST">
+        <label for="nombre">Nombre:</label>
+        <input
+          id="nombre"
+          name="nombre"
+          type="text"
+          required
+          placeholder="Ingrese su nombre..."
+        /><br />
+
+        <label for="apellido">Apellido:</label>
+        <input
+          id="apellido"
+          name="apellido"
+          type="text"
+          placeholder="Ingrese su apellido..."
+        /><br />
+
+        <label for="email">E-mail:</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          required
+          placeholder="Ingrese su e-mail..."
+        /><br />
+
+        <label for="telefono">Telefono:</label>
+        <input
+          id="telefono"
+          name="telefono"
+          type="tel"
+          required
+          placeholder="Ingrese su teléfono..."
+        /><br />
+
+        <label for="consulta">Consulta:</label><br />
+        <textarea
+          id="consulta"
+          name="consulta"
+          rows="5"
+          required
+          placeholder="Envíanos tu consulta, estamos para ayudarte..."
+        ></textarea>
+
+        <div class="botones">
+          <label>
+            <input type="checkbox" name="captcha" required />
+            No soy un robot </label
+          ><br />
+          <button type="submit" class="boton-formulario">
+            Enviar formulario
+          </button>
+          <button type="reset" class="boton-formulario">
+            Reset formulario
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="redes">
+        <a href="https://www.facebook.com/" target="_blank" title="Facebook"
+          ><i class="fa-brands fa-square-facebook"></i
+        ></a>
+        <a href="https://www.twitter.com/" target="_blank" title="Twitter"
+          ><i class="fa-brands fa-x-twitter"></i
+        ></a>
+        <a
+          href="https://www.instagram.com/atico_dev/"
+          target="_blank"
+          title="Instagram"
+          ><i class="fa-brands fa-instagram"></i
+        ></a>
+      </div>
+      <div id="copyright">
+        <p>Derechos reservados @Atico-Dev 2022</p>
+      </div>
+    </footer>
+  </body>
+</html>
